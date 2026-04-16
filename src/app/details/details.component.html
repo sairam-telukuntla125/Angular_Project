@@ -1,0 +1,36 @@
+<p>details works!</p>
+
+<div class="container mt-4" *ngIf="product">
+
+  <div class="row">
+    <div class="col-md-6">
+      <img [src]="product.productImage" class="img-fluid rounded">
+    </div>
+
+    <div class="col-md-6">
+      <h2>{{product.productName}}</h2>
+      <p><b>Product Model:</b> {{product.productModel}}</p>
+
+      <p class="badge bg-warning text-dark">
+        Price: {{product.productPrice}}
+      </p>
+      <br><br>
+
+      <button class="btn btn-success me-2" (click)="buyNow(product.productId)">
+        Buy Now
+      </button>
+
+      <button class="btn btn-primary me-2" (click)="addNow(product)">
+        Add to Cart
+      </button>
+
+      <button class="btn btn-outline-danger" (click)="addToWishlist(product)">
+  <i class="bi bi-heart-fill"></i>
+</button>
+
+
+    </div>
+
+  </div>
+
+</div>

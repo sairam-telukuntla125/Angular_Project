@@ -1,0 +1,18 @@
+
+<h3>My Wishlist</h3>
+
+<div class="row">
+  <div class="col-md-4" *ngFor="let item of wishlistItems">
+    <div class="card mb-3">
+      <div class="card-body text-center">
+        <img [src]="item.productImage" height="150">
+        <h5>{{item.productName}}</h5>
+        <p>{{item.productModel}}</p>
+        <span class="badge bg-warning text-dark">
+          ₹{{item.productPrice}}
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+

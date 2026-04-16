@@ -1,0 +1,24 @@
+
+<div class="container mt-4">
+  <h2>Your Cart</h2>
+
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let item of cartItems">
+      <div class="card h-100 shadow-sm">
+        <img [src]="item.productImage" class="card-img-top img-fluid" style="height:200px; object-fit: contain;"
+          alt="product image">
+
+        <div class="card-body text-center">
+          <h5>{{item.productName}}</h5>
+          <p><b>Model:</b> {{item.productModel}}</p>
+
+          <span class="badge bg-warning text-dark">
+            ₹{{item.productPrice}}
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
